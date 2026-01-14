@@ -1,0 +1,652 @@
+/* CSS Variables - Color Palette */
+:root {
+    /* Primary Colors */
+    --color-primary: #5070ff;
+    --color-primary-hover: #3d5aef;
+    --color-primary-shadow: rgba(80, 112, 255, 0.4);
+    --color-primary-focus-shadow: rgba(80, 112, 255, 0.1);
+    
+    /* Neutral Colors */
+    --color-white: #ffffff;
+    --color-black: #000000;
+    --color-text-primary: #1a1a1a;
+    --color-text-secondary: #333333;
+    --color-text-tertiary: #666666;
+    --color-text-placeholder: #999999;
+    
+    /* Background Colors */
+    --color-bg-primary: #ffffff;
+    --color-bg-secondary: #f5f5f5;
+    --color-bg-dark: #1a1a1a;
+    --color-bg-dark-hover: #2d2d2d;
+    
+    /* Border Colors */
+    --color-border-light: #e0e0e0;
+    --color-border-medium: #b0b0b0;
+    --color-border-focus: #5070ff;
+    
+    /* Shadow Colors */
+    --shadow-sm: rgba(0, 0, 0, 0.08);
+    --shadow-md: rgba(0, 0, 0, 0.1);
+    --shadow-lg: rgba(0, 0, 0, 0.15);
+}
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    line-height: 1.6;
+    color: var(--color-text-secondary);
+    background-color: var(--color-bg-secondary);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Container - Flexbox Layout */
+.container {
+    display: flex;
+    width: 100%;
+    /* max-width: 1200px; */
+    min-height: 100vh;
+    background-color: var(--color-bg-primary);
+    box-shadow: 0 0 30px var(--shadow-md);
+}
+
+/* Left Panel - Branding Section */
+.left-panel {
+    flex: 1;
+    background: var(--color-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.branding-content {
+    text-align: center;
+    color: var(--color-white);
+    z-index: 1;
+    max-width: 900px;
+}
+
+.main-headline {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 3rem;
+    opacity: 0.95;
+}
+
+/* Logo Container */
+.logo-container {
+    position: relative;
+    margin-top: 2rem;
+}
+
+.josh-logo {
+    font-size: 5rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+.j-letter {
+    font-size: 5rem;
+    position: relative;
+}
+
+.red-dot {
+    width: 20px;
+    height: 20px;
+    background-color: #ff4444;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translate(-5px, -5px);
+    box-shadow: 0 2px 8px rgba(255, 68, 68, 0.4);
+}
+
+.osh-text {
+    margin-left: 0.2em;
+}
+
+/* Icons Wrapper - Decorative Elements */
+.icons-wrapper {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    margin: 0 auto;
+}
+
+.icon {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    opacity: 0.8;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    border: 2px solid var(--color-white);
+}
+
+.icon:hover {
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+/* Globe Icon - Circle with lines */
+.icon-globe {
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 50%;
+    border: 2px solid var(--color-white);
+}
+
+.icon-globe:hover {
+    transform: translateX(-50%) scale(1.2);
+}
+
+.icon-globe::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: -2px;
+    right: -2px;
+    height: 2px;
+    background: var(--color-white);
+    transform: translateY(-50%);
+}
+
+.icon-globe::after {
+    content: '';
+    position: absolute;
+    top: -2px;
+    bottom: -2px;
+    left: 50%;
+    width: 2px;
+    background: var(--color-white);
+    transform: translateX(-50%);
+}
+
+/* Cloud Icon */
+.icon-cloud {
+    top: 15%;
+    right: 10%;
+    border-radius: 50px;
+    border: 2px solid var(--color-white);
+    width: 28px;
+    height: 16px;
+}
+
+.icon-cloud::before {
+    content: '';
+    position: absolute;
+    top: -8px;
+    left: 6px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--color-white);
+    background: transparent;
+}
+
+.icon-cloud::after {
+    content: '';
+    position: absolute;
+    top: -6px;
+    right: 4px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 2px solid var(--color-white);
+    background: transparent;
+}
+
+/* Laptop Icon */
+.icon-laptop {
+    top: 30%;
+    right: 0;
+    width: 28px;
+    height: 20px;
+    border: 2px solid var(--color-white);
+    border-radius: 2px 2px 0 0;
+}
+
+.icon-laptop::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 32px;
+    height: 2px;
+    background: var(--color-white);
+}
+
+/* Gears Icon - Two overlapping circles */
+.icon-gears {
+    top: 50%;
+    right: 5%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--color-white);
+    border-radius: 50%;
+}
+
+.icon-gears:hover {
+    transform: translateY(-50%) scale(1.2);
+}
+
+.icon-gears::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--color-white);
+}
+
+/* WiFi Icon - Signal bars */
+.icon-wifi {
+    bottom: 30%;
+    right: 0;
+    width: 24px;
+    height: 18px;
+    border: none;
+}
+
+.icon-wifi::before,
+.icon-wifi::after {
+    content: '';
+    position: absolute;
+    border: 2px solid var(--color-white);
+    border-top: none;
+    border-right: none;
+}
+
+.icon-wifi::before {
+    bottom: 0;
+    right: 0;
+    width: 12px;
+    height: 6px;
+    border-radius: 0 0 0 12px;
+}
+
+.icon-wifi::after {
+    bottom: 0;
+    right: 8px;
+    width: 8px;
+    height: 4px;
+    border-radius: 0 0 0 8px;
+}
+
+/* Bulb Icon */
+.icon-bulb {
+    bottom: 15%;
+    right: 10%;
+    width: 16px;
+    height: 20px;
+    border: 2px solid var(--color-white);
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+}
+
+.icon-bulb::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 4px;
+    background: var(--color-white);
+    border-radius: 0 0 2px 2px;
+}
+
+/* Graph Icon */
+.icon-graph {
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 24px;
+    height: 18px;
+    border: none;
+    border-left: 2px solid var(--color-white);
+    border-bottom: 2px solid var(--color-white);
+}
+
+.icon-graph:hover {
+    transform: translateX(-50%) scale(1.2);
+}
+
+.icon-graph::before,
+.icon-graph::after {
+    content: '';
+    position: absolute;
+    background: var(--color-white);
+}
+
+.icon-graph::before {
+    bottom: 0;
+    left: 4px;
+    width: 3px;
+    height: 8px;
+}
+
+.icon-graph::after {
+    bottom: 0;
+    right: 4px;
+    width: 3px;
+    height: 14px;
+}
+
+/* Play Icon */
+.icon-play {
+    bottom: 15%;
+    left: 10%;
+    width: 0;
+    height: 0;
+    border: none;
+    border-left: 12px solid var(--color-white);
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+}
+
+/* Location Pin Icon */
+.icon-location {
+    bottom: 30%;
+    left: 0;
+    width: 16px;
+    height: 20px;
+    border: 2px solid var(--color-white);
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+}
+
+.icon-location::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(45deg);
+    width: 6px;
+    height: 6px;
+    background: var(--color-white);
+    border-radius: 50%;
+}
+
+/* Arrow Icon */
+.icon-arrow {
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 2px;
+    background: var(--color-white);
+    border: none;
+}
+
+.icon-arrow:hover {
+    transform: translateY(-50%) scale(1.2);
+}
+
+.icon-arrow::after {
+    content: '';
+    position: absolute;
+    right: -4px;
+    top: -4px;
+    width: 0;
+    height: 0;
+    border-left: 8px solid var(--color-white);
+    border-top: 5px solid transparent;
+    border-bottom: 5px solid transparent;
+}
+
+/* Right Panel - Form Section */
+.right-panel {
+    flex: 1;
+    background-color: var(--color-bg-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 2rem;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 450px;
+    background-color: var(--color-bg-primary);
+    border-radius: 12px;
+    padding: 2.5rem;
+    box-shadow: 0 4px 20px var(--shadow-sm);
+}
+
+.form-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-align: center;
+    color: var(--color-text-primary);
+}
+
+/* Google Sign In Button */
+.btn-google {
+    width: 100%;
+    padding: 0.875rem 1.5rem;
+    background-color: var(--color-bg-dark);
+    color: var(--color-white);
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    transition: all 0.3s ease;
+    margin-bottom: 1.5rem;
+}
+
+.btn-google:hover {
+    background-color: var(--color-bg-dark-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px var(--shadow-lg);
+}
+
+.btn-google:active {
+    transform: translateY(0);
+}
+
+.google-icon {
+    width: 20px;
+    height: 20px;
+}
+
+/* Divider */
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.divider-line {
+    flex: 1;
+    height: 1px;
+    background-color: var(--color-border-light);
+}
+
+.divider-text {
+    color: var(--color-text-tertiary);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Form Styles */
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-label {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+}
+
+.form-input {
+    width: 100%;
+    padding: 0.875rem 1rem;
+    border: 2px solid var(--color-border-light);
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    background-color: var(--color-bg-primary);
+}
+
+.form-input::placeholder {
+    color: var(--color-text-placeholder);
+}
+
+.form-input:hover {
+    border-color: var(--color-border-medium);
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: var(--color-border-focus);
+    box-shadow: 0 0 0 3px var(--color-primary-focus-shadow);
+}
+
+/* Sign Up Button */
+.btn-signup {
+    width: 100%;
+    padding: 0.875rem 1.5rem;
+    background: var(--color-primary);
+    color: var(--color-white);
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 0.5rem;
+}
+
+.btn-signup:hover {
+    background: var(--color-primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px var(--color-primary-shadow);
+}
+
+.btn-signup:active {
+    transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+    .container {
+        flex-direction: column;
+        min-height: 100vh;
+    }
+
+    .left-panel {
+        min-height: 40vh;
+        padding: 2rem 1.5rem;
+    }
+
+    .right-panel {
+        min-height: 60vh;
+        padding: 2rem 1.5rem;
+    }
+
+    .main-headline {
+        font-size: 2rem;
+    }
+
+    .icons-wrapper {
+        width: 250px;
+        height: 250px;
+    }
+
+    .icon {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .form-container {
+        padding: 2rem 1.5rem;
+    }
+
+    .form-title {
+        font-size: 1.75rem;
+    }
+
+    .main-headline {
+        font-size: 1.75rem;
+    }
+
+    .subtitle {
+        font-size: 1rem;
+    }
+
+    .josh-logo {
+        font-size: 3.5rem;
+    }
+
+    .icons-wrapper {
+        width: 200px;
+        height: 200px;
+    }
+
+    .icon {
+        font-size: 1rem;
+    }
+}
+
+/* Accessibility Improvements */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Focus visible for keyboard navigation */
+.btn-google:focus-visible,
+.btn-signup:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
+}
